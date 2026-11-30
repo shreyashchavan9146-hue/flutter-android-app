@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "653578865971",
+    "project_id": "chavan-tours-travels",
+    "storage_bucket": "chavan-tours-travels.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:653578865971:android:59c51e1a4d8f281aa70246",
+        "android_client_info": {
+          "package_name": "com.example.chavan_travels"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCktMe1eNYNOeqtbeDDvAtJX-IVLpTvqew"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
