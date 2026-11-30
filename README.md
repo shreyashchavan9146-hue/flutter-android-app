@@ -102,56 +102,6 @@ This helps improve customer engagement and online visibility.
 
 ---
 
-# 🖼️ Application Screenshots
-
-## 🔐 Login Screen
-
-![Login Screen](screenshots/login.png)
-
----
-
-## 📊 Dashboard
-
-![Dashboard](screenshots/dashboard.png)
-
----
-
-## 🚐 Vehicle Management
-
-![Vehicles](screenshots/vehicles.png)
-
----
-
-## 👨‍✈️ Driver Management
-
-![Drivers](screenshots/drivers.png)
-
----
-
-## 📅 Booking Management
-
-![Bookings](screenshots/bookings.png)
-
----
-
-## ⛽ Diesel Management
-
-![Diesel](screenshots/diesel.png)
-
----
-
-## 🔧 Maintenance Management
-
-![Maintenance](screenshots/maintenance.png)
-
----
-
-## 📱 Trip End WhatsApp Message
-
-![Trip End WhatsApp](screenshots/trip_end_whatsapp.png)
-
----
-
 # 🛠️ Technology Stack
 
 | Technology | Usage |
